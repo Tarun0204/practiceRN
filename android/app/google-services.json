@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "402924534356",
+    "project_id": "practicern-79787",
+    "storage_bucket": "practicern-79787.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:402924534356:android:52413338761a84c5510bc1",
+        "android_client_info": {
+          "package_name": "com.practicern"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJrDUuNhAfilhXf_ZGP2YPCpbe_M9Qf44"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
